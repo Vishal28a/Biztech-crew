@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShareBite - Home Donation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sb-header">
+  <div class="logo">ShareBite</div>
+  <nav>
+    <a href="index.html" class="active">Home Donation</a>
+    <a href="restaurant.html">Restaurant / Store</a>
+    <a href="ngo.html">NGO / Volunteer</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Share Home-Cooked Food</h1>
+    <p>Donate safe, fresh home-cooked food to NGOs and volunteers in your city.</p>
+    <p class="live-preview-note">
+      Live preview mode: this demo talks to a simple Java backend running on your machine.
+      Replace the API base URL in de>script.js</code> when you deploy to the cloud.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Home Donation Form</h2>
+    <form id="homeDonationForm" class="sb-form">
+      <div class="form-row">
+        <label for="homeName">Your Name</label>
+        <input type="text" id="homeName" name="name" required>
+      </div>
+
+      <div class="form-row">
+        <label for="homePhone">Phone</label>
+        <input type="tel" id="homePhone" name="phone" required pattern="[0-9]{10}">
+      </div>
+
+      <div class="form-row">
+        <label for="homeDish">Dish Name</label>
+        <input type="text" id="homeDish" name="dishName" required>
+      </div>
+
+      <div class="form-row">
+        <label for="homeCookedTime">Cooked Time (hours ago)</label>
+        <input type="number" id="homeCookedTime" name="cookedTime" min="0" max="24" required>
+      </div>
+
+      <div class="form-row">
+        <label for="homePhotoUrl">Photo URL (optional)</label>
+        <input type="url" id="homePhotoUrl" name="photoUrl" placeholder="https://">
+      </div>
+
+      <fieldset class="form-row checklist-fieldset">
+        <legend>Safety Checklist (required)</legend>
+        <label><input type="checkbox" name="checklist" value="cooked fresh"> Cooked fresh</label>
+        <label><input type="checkbox" name="checklist" value="stored covered"> Stored covered</label>
+        <label><input type="checkbox" name="checklist" value="no spoilage"> No visible spoilage</label>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">
+          <span class="btn-text">Submit Donation</span>
+          <span class="btn-loader"></span>
+        </button>
+        <span id="homeDonationStatus" class="status-text"></span>
+      </div>
+    </form>
+  </section>
+</main>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

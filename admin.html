@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShareBite - Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sb-header">
+  <div class="logo">ShareBite</div>
+  <nav>
+    <a href="index.html">Home Donation</a>
+    <a href="restaurant.html">Restaurant / Store</a>
+    <a href="ngo.html">NGO / Volunteer</a>
+    <a href="admin.html" class="active">Admin</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Admin Dashboard</h1>
+    <p>Review, approve, or reject all donations and view quick stats.</p>
+  </section>
+
+  <section class="card">
+    <h2>Quick Stats (Live Preview)</h2>
+    <div id="adminStats" class="stats-row">
+      <div class="stat-card">
+        <span class="stat-label">Total Donations</span>
+        <span class="stat-value" id="statTotal">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Approved</span>
+        <span class="stat-value" id="statApproved">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Rejected</span>
+        <span class="stat-value" id="statRejected">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Claimed</span>
+        <span class="stat-value" id="statClaimed">0</span>
+      </div>
+    </div>
+    <p class="live-preview-note">
+      This dashboard updates automatically from the in-memory Java list on each refresh.
+      When you restart the server, data resets (preview mode behavior).
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>All Donations</h2>
+    <div id="adminDonationsList" class="grid-list">
+      <!-- populated by script.js -->
+    </div>
+  </section>
+</main>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

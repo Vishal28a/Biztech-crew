@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShareBite - NGO / Volunteer Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sb-header">
+  <div class="logo">ShareBite</div>
+  <nav>
+    <a href="index.html">Home Donation</a>
+    <a href="restaurant.html">Restaurant / Store</a>
+    <a href="ngo.html" class="active">NGO / Volunteer</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>NGO & Volunteer Dashboard</h1>
+    <p>Claim available donations and upload pickup proofs.</p>
+  </section>
+
+  <section class="card">
+    <h2>Sample NGO Profiles</h2>
+    <div class="ngo-list">
+      <div class="ngo-card">
+        <h3>HopeMeals Foundation</h3>
+        <p>Serves slum communities in East City.</p>
+      </div>
+      <div class="ngo-card">
+        <h3>Street Angels Trust</h3>
+        <p>Night-time food distribution near railway stations.</p>
+      </div>
+      <div class="ngo-card">
+        <h3>ChildCare Homes</h3>
+        <p>Supports orphanages with nutritious meals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Available Donations</h2>
+    <div id="ngoDonationsList" class="grid-list">
+      <!-- populated by script.js -->
+    </div>
+  </section>
+</main>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

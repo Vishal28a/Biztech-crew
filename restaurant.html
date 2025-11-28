@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShareBite - Restaurant / Store Donation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sb-header">
+  <div class="logo">ShareBite</div>
+  <nav>
+    <a href="index.html">Home Donation</a>
+    <a href="restaurant.html" class="active">Restaurant / Store</a>
+    <a href="ngo.html">NGO / Volunteer</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Share Surplus Food</h1>
+    <p>Restaurants, supermarkets, and events can donate safe surplus food quickly.</p>
+  </section>
+
+  <section class="card">
+    <h2>Restaurant / Store Donation</h2>
+    <form id="restaurantDonationForm" class="sb-form">
+      <div class="form-row">
+        <label for="restName">Business Name</label>
+        <input type="text" id="restName" name="name" required>
+      </div>
+
+      <div class="form-row">
+        <label for="restPhone">Contact Phone</label>
+        <input type="tel" id="restPhone" name="phone" required pattern="[0-9]{10}">
+      </div>
+
+      <div class="form-row">
+        <label for="restDish">Food Description</label>
+        <input type="text" id="restDish" name="dishName" required>
+      </div>
+
+      <div class="form-row">
+        <label for="restCookedTime">Cooked / Packed Time (hours ago)</label>
+        <input type="number" id="restCookedTime" name="cookedTime" min="0" max="24" required>
+      </div>
+
+      <div class="form-row">
+        <label for="restQuantity">Quantity (approx. servings)</label>
+        <input type="number" id="restQuantity" name="quantity" min="1" required>
+      </div>
+
+      <div class="form-row">
+        <label for="restClosingTime">Closing Time (HH:MM)</label>
+        <input type="time" id="restClosingTime" name="closingTime" required>
+      </div>
+
+      <div class="form-row">
+        <label for="restPhotoUrl">Photo URL (optional)</label>
+        <input type="url" id="restPhotoUrl" name="photoUrl" placeholder="https://">
+      </div>
+
+      <fieldset class="form-row checklist-fieldset">
+        <legend>Safety Checklist (required)</legend>
+        <label><input type="checkbox" name="checklist" value="cooked fresh"> Cooked fresh / prepared today</label>
+        <label><input type="checkbox" name="checklist" value="stored covered"> Stored covered</label>
+        <label><input type="checkbox" name="checklist" value="correct temperature"> Stored at safe temperature</label>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">
+          <span class="btn-text">Submit Donation</span>
+          <span class="btn-loader"></span>
+        </button>
+        <span id="restaurantDonationStatus" class="status-text"></span>
+      </div>
+    </form>
+  </section>
+</main>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
